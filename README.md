@@ -107,3 +107,13 @@ Predictions may be incorrect, particularly on real-world images. Model confidenc
 ## 👩‍💻 Developer
 
 Developed as an Artificial Intelligence and Data Science portfolio project.
+## Screenshots
+
+### Application Homepage
+![Homepage](screenshots/home.png)
+
+### Disease Prediction
+![Prediction](screenshots/prediction.png)
+
+### Disease Information
+![Disease Information](screenshots/disease_info.png)
