@@ -1,7 +1,6 @@
-
 # 🌱 FarmGuardAI – AI-Powered Plant Disease Detection
 
-FarmGuardAI is an AI-based plant leaf disease classification application developed using Deep Learning and Streamlit.
+FarmGuardAI is an AI-powered plant leaf disease classification application developed using Deep Learning and Streamlit.
 
 The system analyzes uploaded leaf images and predicts possible plant diseases across five crop categories.
 
@@ -26,7 +25,7 @@ To explore how Artificial Intelligence can support early plant disease identific
 - Compare selected crop with predicted crop.
 - Provide disease descriptions.
 - Suggest basic next steps.
-- Simple interactive Streamlit interface.
+- Interactive Streamlit interface.
 
 ## 🧠 Technology Stack
 
@@ -43,10 +42,14 @@ To explore how Artificial Intelligence can support early plant disease identific
 
 - Model architecture: ResNet18
 - Number of classes: 23
-- Dataset: Plant Disease Detection
+- Dataset: EdManZoeTech Plant Disease Detection
+- Training accuracy: 94.22%
+- Validation accuracy: 95.21%
 - Test accuracy: 94.71%
+- Macro F1-score: 94.12%
+- Weighted F1-score: 94.71%
 
-The accuracy represents evaluation on the held-out dataset. Real-world field performance may differ.
+The accuracy represents evaluation on a separate held-out test dataset. Real-world field performance may differ.
 
 ## 📁 Project Structure
 
@@ -58,32 +61,55 @@ FarmGuardAI/
 │   └── disease_info.py
 ├── models/
 │   └── farmguard_resnet18.pth
-├── data/
+├── screenshots/
+│   ├── home.png
+│   ├── prediction.png
+│   └── disease_info.png
 ├── app.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
+## 🖥️ Screenshots
+
+### Application Homepage
+
+![FarmGuardAI Homepage](screenshots/home.png)
+
+### Disease Prediction
+
+![Disease Prediction](screenshots/prediction.png)
+
+### Disease Information
+
+![Disease Information](screenshots/disease_info.png)
+
 ## 🚀 How to Run
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Dharshini-1804/FarmGuardAI.git
 ```
 
-### 2. Install dependencies
+### 2. Navigate to the project folder
+
+```bash
+cd FarmGuardAI
+```
+
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Add the trained model
+### 4. Add the trained model
 
 Place `farmguard_resnet18.pth` inside the `models` folder.
 
-### 4. Start the application
+### 5. Start the application
 
 ```bash
 python -m streamlit run app.py
@@ -91,12 +117,25 @@ python -m streamlit run app.py
 
 ## 📚 Dataset
 
-Dataset: EdManZoeTech Plant Disease Detection
+**Dataset:** EdManZoeTech Plant Disease Detection
 
-Source:
-https://huggingface.co/datasets/EdManZoeTech/plant-disease-detection
+**Source:** https://huggingface.co/datasets/EdManZoeTech/plant-disease-detection
 
-Dataset license: MIT (as stated on the dataset card).
+**Dataset license:** MIT (as stated on the dataset card).
+
+### Dataset Details
+
+- Training images: 28,580
+- Validation images: 3,572
+- Testing images: 3,573
+- Total classes: 23
+- Supported crops: Apple, Corn, Pepper, Potato and Tomato.
+
+## 🌐 Live Application
+
+Try FarmGuardAI here:
+
+https://farmguardai-3rkwyntfb3psbzsxlxfren.streamlit.app/
 
 ## ⚠️ Disclaimer
 
@@ -107,30 +146,3 @@ Predictions may be incorrect, particularly on real-world images. Model confidenc
 ## 👩‍💻 Developer
 
 Developed as an Artificial Intelligence and Data Science portfolio project.
-## Screenshots
-
-### Application Homepage
-![Homepage](screenshots/home.png)
-
-### Disease Prediction
-![Prediction](screenshots/prediction.png)
-
-### Disease Information
-![Disease Information](screenshots/disease_info.png)
-
-## Model Performance
-
-The FarmGuardAI model was evaluated on a separate test dataset.
-
-- Training Accuracy: 94.22%
-- Validation Accuracy: 95.21%
-- Test Accuracy: 94.71%
-- Macro F1-score: 94.12%
-- Weighted F1-score: 94.71%
-
-### Dataset Details
-- Training images: 28,580
-- Validation images: 3,572
-- Testing images: 3,573
-- Total classes: 23
-- Supported crops: Apple, Corn, Pepper, Potato, and Tomato 
