@@ -118,8 +118,19 @@ Developed as an Artificial Intelligence and Data Science portfolio project.
 ### Disease Information
 ![Disease Information](screenshots/disease_info.png)
 
-Step 2.4: Upload the changes to GitHub
-In VS Code terminal:
-git add .
-git commit -m "Add application screenshots"
-git push
+## Model Performance
+
+The FarmGuardAI model was evaluated on a separate test dataset.
+
+- Training Accuracy: 94.22%
+- Validation Accuracy: 95.21%
+- Test Accuracy: 94.71%
+- Macro F1-score: 94.12%
+- Weighted F1-score: 94.71%
+
+### Dataset Details
+- Training images: 28,580
+- Validation images: 3,572
+- Testing images: 3,573
+- Total classes: 23
+- Supported crops: Apple, Corn, Pepper, Potato, and Tomato 
