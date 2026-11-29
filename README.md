@@ -117,3 +117,9 @@ Developed as an Artificial Intelligence and Data Science portfolio project.
 
 ### Disease Information
 ![Disease Information](screenshots/disease_info.png)
+
+Step 2.4: Upload the changes to GitHub
+In VS Code terminal:
+git add .
+git commit -m "Add application screenshots"
+git push
